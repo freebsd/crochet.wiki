@@ -21,8 +21,8 @@ with the same work environment.
      If you don't know how to do this, ask on a Mac forum.
 
 2) Install VMWare Fusion.
-     (No reason this shouldn't be feasible with Parallels, but someone
-     would have to figure out how to get Crochet to build Parallels images.)
+     (No reason this shouldn't be feasible with Parallels or VirtualBox, but
+     Crochet doesn't yet build correct Parallels or VirtualBox VMs.)
 
 3) Set up NFS export of /Users on the Mac to VMWare images.
      My /etc/exports on the Mac looks like this:
