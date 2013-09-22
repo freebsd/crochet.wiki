@@ -53,7 +53,7 @@ Verify:  After rebooting the FreeBSD VM, you should be able to log into the same
 
 Verify: Make sure you can do SVN checkouts and updates in either place.  You'll need to verify you have the same SVN version on either side.  Completely indecipherable failures are probably due to NFS locking; SVN does not have clear error messages when it can't get file locks.
 
-# Build a new FreeBSD VM from your old FreeBSD VM
+# Build a new FreeBSD VM with your old FreeBSD VM
 
 1) Get a copy of Crochet:
 
@@ -78,7 +78,7 @@ This should put the new VM into a directory called
 
 This may take a couple of hours depending on how fast your machine is.
 
-At this point, you should be able to open the new VM from the Mac side and have it "just work."  In particular, you should be able to log into the new VM and use it to build the next version:
+At this point, you should be able to open the new VM from the Mac side and have it "just work."  In particular, you should be able to log into the most recent VM and use it to build the next one:
 
   cd crochet-freebsd
   svnlite up src
