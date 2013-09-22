@@ -42,7 +42,7 @@ with the same work environment.
 
 Verify:  After rebooting the FreeBSD VM, you should be able to log into the same account on FreeBSD or Mac, edit files in either place, etc.
 
-Verify: Make sure you can do SVN checkouts and updates in either place.  You'll need to verify you have the same SVN version on either side.  Completely indecipherable failures are probably due to NFS locking; SVN does not have clear error messages when it can't get file locks.
+Verify: Make sure you can do SVN checkouts and updates in either place.  You'll need to verify you have the same version of SVN on either side.  Mysterious SVN failures are probably due to NFS locking; SVN does not have clear error messages when it can't get file locks.
 
 # Build a new FreeBSD VM with your old FreeBSD VM
 
