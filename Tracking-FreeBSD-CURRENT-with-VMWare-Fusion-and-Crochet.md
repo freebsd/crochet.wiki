@@ -78,15 +78,16 @@ This should put the new VM into a directory called
 
 This may take a couple of hours depending on how fast your machine is.
 
-At this point, you should be able to open the new VM from the Mac side and have it "just work."  In particular, you should be able to log into the most recent VM and use it to build the next one:
-
-  cd crochet-freebsd
-  svnlite up src
-  ./crochet -c vmware.config.sh
+At this point, you should be able to open the new VM from the Mac side and have it "just work."
 
 # Keep Climbing
 
-You can now keep using the last VM to build the next one.
+In particular, you can now log into the VM you just built and use it to build the next one:
+
+  cd crochet-freebsd
+  svnlite up src
+  rm -rf work/*
+  ./crochet -c vmware.config.sh
 
 Each new VM is a completely clean "from scratch" system
 build, so this approach avoids propagating any leftover
