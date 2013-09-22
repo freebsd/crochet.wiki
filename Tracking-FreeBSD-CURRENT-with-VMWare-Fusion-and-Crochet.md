@@ -6,7 +6,7 @@ Warning:  I've tried to be complete, but I know the following instructions omit 
 
 Basic idea:
 * Share /Users between Mac OS and FreeBSD VMs
-  Caveat:  Practically, this requires Mac OS to be running a case-sensitive filesystem.
+  Caveat:  Practically, this requires Mac OS to be running a case-sensitive filesystem.  Reportedly, some Mac software does not run correctly on a case-sensitive filesystem, so this might limit your ability to do other things on your Mac.
 * Use Crochet (running on FreeBSD) to build new VMs on FreeBSD that you can then run on Mac OS.
 
 Since /Users is shared, this allows you to build and boot a new
@@ -15,17 +15,11 @@ with the same work environment.
 
 # Get your first FreeBSD VM running with shared /Users
 
-1) Reinstall Mac OS with case-sensitive filesystem.
-     This generally requires reinstalling Mac OS.
-     Caveat: Some software reportedly doesn't work with this.
-     If you don't know how to do this, ask on a Mac forum.
+1) Reinstall Mac OS with case-sensitive filesystem. This generally requires reinstalling Mac OS; please ask on a Mac forum if you don't know how to do this.
 
-2) Install VMWare Fusion.
-     (No reason this shouldn't be feasible with Parallels or VirtualBox, but
-     Crochet doesn't yet build correct Parallels or VirtualBox VMs.)
+2) Install VMWare Fusion.  (No reason this shouldn't be feasible with Parallels or VirtualBox, but Crochet doesn't yet build correct Parallels or VirtualBox VMs.)
 
-3) Set up NFS export of /Users on the Mac to VMWare images.
-     My /etc/exports on the Mac looks like this:
+3) Set up NFS export of /Users on the Mac to VMWare images. My /etc/exports on the Mac looks like this:
 
     /Users -alldirs -maproot=root -network 192.168.177.0 -mask 255.255.255.0
     /Users -alldirs -maproot=root -network 172.16.158.0 -mask 255.255.255.0
@@ -36,9 +30,7 @@ with the same work environment.
 
     192.168.177.1:/Users /Users hfs rw 0 0
 
-6) Enable NFSv3 client support on FreeBSD (Mac only serves NFSv3,
-    so we can't take advantage of NFSv4 goodness here) by enabling
-    lockd/statd on FreeBSD in rc.conf:
+6) Enable NFSv3 client support on FreeBSD (Mac only serves NFSv3, so we can't take advantage of NFSv4 goodness here) by enabling lockd/statd on FreeBSD in rc.conf:
 
     rpc_lockd_enable="YES"
     rpc_statd_enable="YES"
@@ -57,20 +49,20 @@ Verify: Make sure you can do SVN checkouts and updates in either place.  You'll 
 
 1) Get a copy of Crochet:
 
-     git clone https://github.com/kientzle/crochet-freebsd.git
+    git clone https://github.com/kientzle/crochet-freebsd.git
 
 2) Adjust the vmware.config.sh file at the bottom of this article to match your expectations.
 
 3) Check out FreeBSD source into the Crochet directory:
 
-     cd crochet-freebsd
-     svn co http://svn.freebsd.org/base/head src
+    cd crochet-freebsd
+    svn co http://svn.freebsd.org/base/head src
 
 Note:  If you have everything set up properly, you should be able to perform the above three steps from Mac OS or FreeBSD.  (On FreeBSD, use the built-in 'svnlite' command instead of installing the standard subversion package.)
 
 4) Build a new VM on FreeBSD:
 
-     ./crochet -c vmware.config.sh
+    ./crochet -c vmware.config.sh
 
 This should put the new VM into a directory called
 
@@ -84,10 +76,10 @@ At this point, you should be able to open the new VM from the Mac side and have 
 
 In particular, you can now log into the VM you just built and use it to build the next one:
 
-  cd crochet-freebsd
-  svnlite up src
-  rm -rf work/*
-  ./crochet -c vmware.config.sh
+    cd crochet-freebsd
+    svnlite up src
+    rm -rf work/*
+    ./crochet -c vmware.config.sh
 
 Each new VM is a completely clean "from scratch" system
 build, so this approach avoids propagating any leftover
