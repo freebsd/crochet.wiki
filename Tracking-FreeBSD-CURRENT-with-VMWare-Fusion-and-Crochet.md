@@ -47,7 +47,7 @@ with the same work environment.
 7) Add an account to FreeBSD that matches your home account on the Mac:
 * Same name
 * Same UID, GID
-* Same home directory: /Users/<account>/
+* Same home directory: /Users/_account_/
 
 Verify:  After rebooting the FreeBSD VM, you should be able to log into the same account on FreeBSD or Mac, edit files in either place, etc.
 
