@@ -6,7 +6,7 @@ Warning:  I've tried to be complete, but I know the following instructions omit 
 
 Basic idea:
 * Share /Users between Mac OS and FreeBSD VMs.  (Caveat:  Practically, this requires Mac OS to be running a case-sensitive filesystem.  Reportedly, some Mac software does not run correctly on a case-sensitive filesystem, so this might limit your ability to do other things on your Mac.)
-* Use Crochet (running on FreeBSD) to build new VMs on FreeBSD that you can then run on Mac OS.
+* Run Crochet on a FreeBSD VM to build the next FreeBSD VM.
 
 Since /Users is shared, this allows you to build and boot a new
 VM with a new FreeBSD version and then run the new system
