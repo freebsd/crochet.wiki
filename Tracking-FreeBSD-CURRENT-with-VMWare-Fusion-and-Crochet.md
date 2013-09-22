@@ -15,7 +15,7 @@ with the same work environment.
 
 # Get your first FreeBSD VM running with shared /Users
 
-1) Reinstall Mac OS with case-sensitive filesystem. This generally requires reinstalling Mac OS; please ask on a Mac forum if you don't know how to do this.
+1) Configure Mac OS with a case-sensitive filesystem. This generally requires reinstalling Mac OS completely from scratch; please ask on a Mac forum if you don't know how to do this.
 
 2) Install VMWare Fusion.  (No reason this shouldn't be feasible with Parallels or VirtualBox, but Crochet doesn't yet build correct Parallels or VirtualBox VMs.)
 
@@ -30,7 +30,7 @@ with the same work environment.
 
     192.168.177.1:/Users /Users hfs rw 0 0
 
-6) Enable NFSv3 client support on FreeBSD (Mac only serves NFSv3, so we can't take advantage of NFSv4 goodness here) by enabling lockd/statd on FreeBSD in rc.conf:
+6) Enable NFSv3 client support on FreeBSD (Mac OS doesn't serve NFSv4) by enabling lockd/statd on FreeBSD in rc.conf:
 
     rpc_lockd_enable="YES"
     rpc_statd_enable="YES"
