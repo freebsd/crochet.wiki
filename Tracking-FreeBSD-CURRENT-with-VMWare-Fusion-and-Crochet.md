@@ -1,4 +1,4 @@
-Some time back, I added some code to Crochet[1] to build VMWare images directly.  I recently had a spare MacBook sitting in my office and decided to try using this as a way to track -CURRENT.
+Some time back, I added some code to Crochet to build VMWare images directly.  I recently had a spare MacBook sitting in my office and decided to try using this as a way to track -CURRENT.
 
 So far, it seems to work pretty well; I thought I'd share what I've done so far and see if other people have ideas for improving this.
 
