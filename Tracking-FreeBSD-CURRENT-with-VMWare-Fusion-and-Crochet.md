@@ -66,6 +66,8 @@ Verify: Make sure you can do SVN checkouts and updates in either place.  You'll 
      cd crochet-freebsd
      svn co http://svn.freebsd.org/base/head src
 
+Note:  If you have everything set up properly, you should be able to perform the above three steps from Mac OS or FreeBSD.  (On FreeBSD, use the built-in 'svnlite' command instead of installing the standard subversion package.)
+
 4) Build a new VM on FreeBSD:
 
      ./crochet -c vmware.config.sh
@@ -74,8 +76,7 @@ This should put the new VM into a directory called
 
     FreeBSD-CURRENT-i386-GENERIC-r<revision>.vmwarevm
 
-This will take a couple of hours depending on how fast your
-machine is.
+This may take a couple of hours depending on how fast your machine is.
 
 At this point, you should be able to open the new VM from the Mac side and have it "just work."  In particular, you should be able to log into the new VM and use it to build the next version:
 
@@ -105,13 +106,15 @@ system.
 
 * I've not yet come up with a completely satisfactory way to share ports/packages across VMs.
 
-* VMWare launches VMs with a big "VMWare" boot splash that doesn't go away.  I've found it necessary to start a new VM and immediately suspend/resume it before I can see the FreeBSD console.
+* I'm considering moving the VMWare builder into a separate "board" rather than having it be an "option" for the GenericI386 board.  That would allow adding VMWare-specific options to tweak the generated VM.
+
+* VMWare launches VMs with a big "VMWare" boot splash that doesn't go away.  I've found it necessary to start a new VM and immediately suspend/resume it before I can see the FreeBSD console.  If you figure out how to fix this, I'm very interested.
 
 * NFSv3 file locking is not particularly robust and SVN requires good file locking.  Git seems to work better over NFS than SVN does.
 
-* Need some effort to keep UIDs, GIDs, etc, consistent across Mac and FreeBSD environments.
+* Need some manual effort to keep UIDs, GIDs, etc, consistent across Mac and FreeBSD environments.
 
-* I've gotten confused a few times typing a command into the wrong window.  In particular, Mac cannot run Crochet.
+* I've gotten confused a few times typing a command into the wrong window.  In particular, Mac OS cannot run Crochet.  :-)
 
 # Crochet configuration file: vmware.config.sh 
 
