@@ -1,7 +1,4 @@
 
-PROJECTS
-------------
-
 There are still plenty of ways this script could
 be improved:
 
