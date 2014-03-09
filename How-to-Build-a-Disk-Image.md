@@ -1,7 +1,4 @@
 
-How to Build a Disk Image
--------------------------
-
 The crochet.sh script can build a complete bootable
 FreeBSD image ready to be copied to a suitable device
 (e.g., SDHC card, Compact Flash card, disk drive, etc.).
