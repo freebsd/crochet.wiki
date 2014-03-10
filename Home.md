@@ -1,6 +1,7 @@
-
 Useful links
 -------------
+
+[FAQ](https://github.com/kientzle/crochet-freebsd/wiki/FAQ)
 
 [Command Line Options](https://github.com/kientzle/crochet-freebsd/wiki/Command-Line-Options)
 
