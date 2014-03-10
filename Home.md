@@ -9,7 +9,7 @@ Useful links
 
 [Supported Platforms](https://github.com/kientzle/crochet-freebsd/wiki/Supported-Platforms)
 
-[Projects](https://github.com/kientzle/crochet-freebsd/wiki/Projects)
+[Future Projects](https://github.com/kientzle/crochet-freebsd/wiki/Projects)
 
 [Using VMWare Fusion on Mac OS with Crochet to track FreeBSD-CURRENT.](https://github.com/kientzle/crochet-freebsd/wiki/Tracking-FreeBSD-CURRENT-with-VMWare-Fusion-and-Crochet)
 
