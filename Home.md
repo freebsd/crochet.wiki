@@ -1,8 +1,6 @@
-Welcome to the crochet-freebsd wiki!
-----------------------
 
 Useful links
-=============
+-------------
 
 [Command Line Options](https://github.com/kientzle/crochet-freebsd/wiki/Command-Line-Options)
 
@@ -15,6 +13,6 @@ Useful links
 [Using VMWare Fusion on Mac OS with Crochet to track FreeBSD-CURRENT.](https://github.com/kientzle/crochet-freebsd/wiki/Tracking-FreeBSD-CURRENT-with-VMWare-Fusion-and-Crochet)
 
 Articles about using Crochet:
-=============
+-------------
 
 
