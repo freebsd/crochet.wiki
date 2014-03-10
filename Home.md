@@ -16,4 +16,6 @@ Useful links
 Articles about using Crochet:
 -------------
 
+[How does the Crochet-FreeBSD ARM boot work?](http://blog.khubla.com/freebsd/how-does-the-crochet-freebsd-arm-boot-work)
+
 
