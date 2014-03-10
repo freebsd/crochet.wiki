@@ -16,6 +16,8 @@ Useful links
 Articles about using Crochet:
 -------------
 
+[Building a custom FreeBSD SD card image for the BeagleBone](http://minix-i2c.blogspot.ca/2013/09/building-custom-freebsd-sd-card-image.html)
+
 [How does the Crochet-FreeBSD ARM boot work?](http://blog.khubla.com/freebsd/how-does-the-crochet-freebsd-arm-boot-work)
 
 [Spelunking the Crochet-FreeBSD Wandboard boot](http://blog.khubla.com/freebsd/spelunking-the-crochet-freebsd-wandboard-boot)
