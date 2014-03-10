@@ -18,4 +18,12 @@ Articles about using Crochet:
 
 [How does the Crochet-FreeBSD ARM boot work?](http://blog.khubla.com/freebsd/how-does-the-crochet-freebsd-arm-boot-work)
 
+[Spelunking the Crochet-FreeBSD Wandboard boot](http://blog.khubla.com/freebsd/spelunking-the-crochet-freebsd-wandboard-boot)
 
+[Building FreeBSD-9.2 for Soekris using Crochet-BSD](http://blog.khubla.com/freebsd/building-freebsd-9-2-for-soekris-using-crochet-bsd)
+
+[FreeBSD-11 on Wandboard](http://blog.khubla.com/freebsd/freebsd-11-on-wandboard)
+
+[Building the Wandboard boot loader](http://blog.khubla.com/uncategorized/building-the-wandboard-boot-loader)
+
+[Building a Beaglebone FreeBSD Kernel](http://blog.khubla.com/freebsd/building-a-beaglebone-freebsd-kernel)
