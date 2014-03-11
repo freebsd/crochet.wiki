@@ -11,3 +11,9 @@ Why does nothing show up on my HDMI or VGA monitor?
 -------------
 
 Not every platform supports HDMI or VGA yet.  Most platforms support RS-232.
+
+Where can I get packages?
+-------------
+
+FreeBSD packages are [here](http://ftp.freebsd.org/pub/FreeBSD/ports/).
+
