@@ -98,11 +98,9 @@ system.
 
 * I've not yet come up with a completely satisfactory way to share ports/packages across VMs.
 
-* I'm considering moving the VMWare builder into a separate "board" rather than having it be an "option" for the GenericI386 board.  That would allow adding VMWare-specific options to tweak the generated VM.
-
 * VMWare launches VMs with a big "VMWare" boot splash that doesn't go away.  I've found it necessary to start a new VM and immediately suspend/resume it before I can see the FreeBSD console.  If you figure out how to fix this, I'm very interested.
 
-* NFSv3 file locking is not particularly robust and SVN requires good file locking.  Git seems to work better over NFS than SVN does.
+* NFSv3 file locking is not particularly robust and SVN requires good file locking.  Mac OS seems to stop the lock daemon periodically which stalls a lot of NFS requests until it restarts.  Git seems to work better over NFS than SVN does.
 
 * Need some manual effort to keep UIDs, GIDs, etc, consistent across Mac and FreeBSD environments.
 
@@ -111,6 +109,9 @@ system.
 # Crochet configuration file: vmware.config.sh 
 
     # vmware.config.sh
+    # TODO: The following is from the old Crochet setup that had VMWare
+    # support as an "option" on the "GenericI386" board.  It's
+    # since been separated to it's own board target...
 
     # Find out the current FreeBSD revision and decide the
     # name of the VM and the directory where it will go.
