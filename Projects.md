@@ -1,4 +1,3 @@
-
 There are still plenty of ways this script could
 be improved:
 
@@ -15,11 +14,10 @@ be improved:
   definition.
 
 * Package Installation.  Pkgng packages can be installed using
-    option PackageInit <repository>
-    option Package <name>
+    `option PackageInit <repository>` and
+    `option Package <name>`
   assuming you have a suitable pkgng repository.  Cross-installs
-  mostly work; there are a few minor bugs in the pkgng tools that
-  are being actively worked on.
+  mostly work but there are subtle bugs that need to be tracked down.
 
   It should be possible to support pkg_add for same-architecture
   installs, though this requires tricky chroot games to get right.
@@ -32,10 +30,10 @@ be improved:
 * Support for read-only root and other more complex partitioning
   approaches.
 
-* NanoBSD-style split-partition support.  Ideally, this would be a
-  "mix in" capability that users could request with any board.
+* Improved VM building.  The VMWareGuest configuration can build
+  a VMWare virtual machine (which is more than just the disk image).
+  There are some bugs that might be problems with VMWareGuest
+  setting up the various VM configuration files or might be FreeBSD
+  kernel bugs; I'm not sure.  It should also be possible to directly
+  build Bhyve, Parallels, VirtualBox, or OVF VM images.
 
-* Improved support for virtual environments.  The VMWare-guest option
-  demonstrates how to do this.  It should be relatively
-  straightforward to add support for directly building Parallels,
-  VirtualBox, or standard OVF VM images.
