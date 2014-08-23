@@ -1,5 +1,6 @@
 * [Alix](http://pcengines.ch/alix.htm)
 * [BeagleBone](http://beagleboard.org/)
+* [Chromebook Snow](http://www.samsung.com/ca/consumer/office/chrome-devices/chromebooks/XE303C12-A01CA)
 * [PandaBoard](http://pandaboard.org/)
 * [RaspberryPi](http://www.raspberrypi.org/)
 * [Soekris](http://soekris.com/)
