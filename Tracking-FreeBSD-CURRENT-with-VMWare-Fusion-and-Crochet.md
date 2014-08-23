@@ -109,9 +109,6 @@ system.
 # Crochet configuration file: vmware.config.sh 
 
     # vmware.config.sh
-    # TODO: The following is from the old Crochet setup that had VMWare
-    # support as an "option" on the "GenericI386" board.  It's
-    # since been separated to it's own board target...
 
     # Find out the current FreeBSD revision and decide the
     # name of the VM and the directory where it will go.
@@ -120,9 +117,11 @@ system.
     VMDIR=/Users/kientzle/projects/FreeBSD/VMWare/${BASEIMG}.vmwarevm
 
     # Ask Crochet for a standard I386 build in a VMWare VM    
-    board_setup GenericI386
+    board_setup VMWareGuest
+    option VMWareDir ${VMDIR}
+    option VMWareName ${BASEIMG}
     option ImageSize 8g
-    option VMWare-guest -n ${BASEIMG} -p ${VMDIR}
+
     # Look for FreeBSD src in the Crochet dir.
     FREEBSD_SRC=${TOPDIR}/src
 
