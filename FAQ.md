@@ -1,7 +1,7 @@
 Why can't I log in with ssh?
 -------------
 
-The default install of FreeBSD doesn't allow root to log in.  You have two options
+The default install of FreeBSD doesn't allow root to log in over ssh.  You have two options
 
 * If your platform has a serial console, log into the console using a serial cable and create yourself a user other than root.
 
