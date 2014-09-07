@@ -21,6 +21,11 @@ Using the script to build an image consists of a few steps:
    want to use.  The name here should exactly match a
    directory under "board/".
 
+   The configuration file can specify a wide variety of
+   customizations for the generated image.  The config.sh.sample
+   file includes extensive documentation in the form of
+   comments.
+
 3. RUN crochet.sh as root
 
    `$ sudo /bin/sh crochet.sh -c <config file>`
@@ -32,7 +37,14 @@ Using the script to build an image consists of a few steps:
 
    As soon as it finds all the required pieces, the script will then
    compile everything and build the disk image.  This part of the
-   process can take several hours.
+   process can take many hours.
+
+   Crochet keeps the built system, kernel, and other files between runs.
+   In many cases, you can adjust the configuration and re-run crochet
+   to build a new image in just a few minutes.  However, if you
+   update the FreeBSD sources or make a significant configuration
+   change, you should probably delete the contents of the `work`
+   directory to force everything to be rebuilt from scratch.
 
    Shortcut:  If you only want the most basic build for a board,
    you can use this command without creating a config file:
