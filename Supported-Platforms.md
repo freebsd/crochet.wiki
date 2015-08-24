@@ -1,8 +1,9 @@
 * [Alix](http://pcengines.ch/alix.htm)
+* [BananaPi](http://www.bananapi.org/)
 * [BeagleBone](http://beagleboard.org/)
 * [Chromebook Snow](http://www.samsung.com/ca/consumer/office/chrome-devices/chromebooks/XE303C12-A01CA)
 * [PandaBoard](http://pandaboard.org/)
-* [RaspberryPi](http://www.raspberrypi.org/)
+* [RaspberryPi and RaspberryPi 2](http://www.raspberrypi.org/)
 * [Soekris](http://soekris.com/)
 * generic x86 systems.
 * [Wandboard](http://wandboard.org/)
