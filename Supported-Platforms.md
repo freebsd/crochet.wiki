@@ -2,6 +2,7 @@
 * [BananaPi](http://www.bananapi.org/)
 * [BeagleBone](http://beagleboard.org/)
 * [Chromebook Snow](http://www.samsung.com/ca/consumer/office/chrome-devices/chromebooks/XE303C12-A01CA)
+* [Cubieboard](http://cubieboard.org/)
 * [PandaBoard](http://pandaboard.org/)
 * [RaspberryPi and RaspberryPi 2](http://www.raspberrypi.org/)
 * [Soekris](http://soekris.com/)
